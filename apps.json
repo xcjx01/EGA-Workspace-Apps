@@ -1,4 +1,12 @@
 {
   "version": 1,
-  "apps": []
+  "apps": [
+    {
+      "name": "WhatsApp Business",
+      "version": "Tersedia",
+      "description": "WhatsApp Business untuk Work Profile",
+      "package": "com.whatsapp.w4b",
+      "download_url": "https://github.com/xcjx01/EGA-Workspace-Apps/releases/download/v1.0/whatsapp.apk"
+    }
+  ]
 }
