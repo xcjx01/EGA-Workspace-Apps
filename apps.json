@@ -7,6 +7,13 @@
       "description": "WhatsApp Business untuk Work Profile",
       "package": "com.whatsapp.w4b",
       "download_url": "https://github.com/xcjx01/EGA-Workspace-Apps/releases/download/v1.0/whatsapp.apk"
+    },
+    {
+      "name": "Super Proxy",
+      "version": "Tersedia",
+      "description": "Super Proxy untuk Work Profile",
+      "package": "com.scheler.superproxy",
+      "download_url": "https://github.com/xcjx01/EGA-Workspace-Apps/raw/refs/heads/main/apks/superproxy.apk"
     }
   ]
 }
